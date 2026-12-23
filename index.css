@@ -595,3 +595,15 @@ a {
   font-size: 16px;
   color: #999;
 }
+.s25, .s28, .s43, .s46, .s53, .s56 {
+  height: 440px;
+  padding-top: 30px;
+  font-size: 18px;
+  line-height: 26px;
+}
+.s27, .s30, .s45, .s48, .s55, .s58 {
+  width: 260px;
+  height: 260px;
+  margin-top: 24px;
+  object-fit: contain;
+}
